@@ -37,10 +37,13 @@ On the use of Qiskit Metal coded in Python to generate design files for building
 | - |
 | [Installing Qiskit Metal Using Git+URL_by Onri Jay Benally](https://github.com/OJB-Quantum/Qiskit-Metal-to-Litho/blob/main/Installing%20Qiskit%20Metal%20Using%20Git%2BURL_by%20Onri%20Jay%20Benally.pdf) |
 
-### To Install and Run Qiskit Metal for Layout Generation in Google Colab, Run This Code Cell Up Front
+### To Install and Run Qiskit Metal for Layout Generation Using UV in Google Colab, Run This Code Cell Up Front
 
 ```
-
+# In Colab / Binder, uncomment to install Quantum Metal (lite, no Qt).
+# Locally you should already have it via `pip install quantum-metal` or
+# `pip install 'quantum-metal[gui]'` for the desktop GUI.
+!uv pip install -q quantum-metal
 ```
 
 | Quantum Chip Rendering Steps: |
